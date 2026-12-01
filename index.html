@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marina | Marketing e Programação</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar lg:navbar-expand" aria-label="Menu principal">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Marina Siqueira</a>
+
+                <button class="btn-outline navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal">
+                    Menu
+                </button>
+
+                <dialog class="drawer drawer-end" id="menuPrincipal" aria-labelledby="tituloMenu">
+                    <div class="drawer-header">
+                        <span class="drawer-title" id="tituloMenu">Menu</span>
+                        <button class="btn-close" type="button" data-bs-dismiss="drawer"
+                            aria-label="Fechar menu"></button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <div class="nav navbar-nav ms-auto">
+                            <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+                            <a class="nav-link" href="sobre.html">Sobre</a>
+                            <a class="nav-link" href="contato.html">Contato</a>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container apresentacao">
+            <h1>Marketing e programação.</h1>
+            <p>
+                Sou Marina Siqueira, estrategista digital e estudante de
+                Análise e Desenvolvimento de Sistemas no IFES.
+                Aqui compartilho os projetos que desenvolvo e os resultados
+                das campanhas que gerencio.
+            </p>
+        </section>
+    </main>
+
+    <script type="module" src="js/bootstrap.bundle.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
