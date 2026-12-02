@@ -49,16 +49,42 @@
                 Aqui compartilho os projetos que desenvolvo e os resultados
                 das campanhas que gerencio.
             </p>
-            <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+            <a class="btn botao-projeto" href="#projetos">Ver projetos</a>
+            <a class="btn botao-projeto" href="#marketing">
+                Ver resultados de marketing
+            </a>
         </section>
         <section id="projetos" class="container py-5">
             <h2>Projetos de programação</h2>
             <p>Projetos que desenvolvi na faculdade e por conta própria.</p>
             <div class="row g-4">
                 <div class="col-12 md:col-6">
-                    <article class="card">
-                        <img src="img/emulador.png" class="card-img-top"
-                            alt="Tela do RetroPlay com um jogo do Mario em execução">
+                    <article class="card h-100">
+                        <div id="carrosselRetroplay" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="img/retroplay-catalogo.png" class="d-block w-100 card-img-top"
+                                        alt="Catálogo do RetroPlay com consoles e capas de jogos de NES">
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="img/emulador.png" class="d-block w-100 card-img-top"
+                                        alt="Jogo do Mario rodando no emulador do RetroPlay">
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-end gap-2 p-2">
+                                <button class="btn-icon" type="button" data-bs-target="#carrosselRetroplay"
+                                    data-bs-slide="prev" aria-label="Imagem anterior do RetroPlay">
+                                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                </button>
+
+                                <button class="btn-icon" type="button" data-bs-target="#carrosselRetroplay"
+                                    data-bs-slide="next" aria-label="Próxima imagem do RetroPlay">
+                                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                        </div>
                         <div class="card-body">
                             <h3 class="card-title">Emulador de jogos no navegador</h3>
                             <p class="card-text">
@@ -72,7 +98,51 @@
                         </div>
                     </article>
                 </div>
+                <div class="col-12 md:col-6">
+                    <article class="card h-100">
+                        <div id="carrosselSobreMim" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="img/sobre-mim.png" class="d-block w-100 card-img-top"
+                                        alt="Página de apresentação de Marina Siqueira">
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="img/lista-tarefas.png" class="d-block w-100 card-img-top"
+                                        alt="Lista de tarefas com a tarefa Estudar e o botão Remover">
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-end gap-2 p-2">
+                                <button class="btn-icon" type="button" data-bs-target="#carrosselSobreMim"
+                                    data-bs-slide="prev" aria-label="Imagem anterior do projeto Sobre mim">
+                                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                </button>
+
+                                <button class="btn-icon" type="button" data-bs-target="#carrosselSobreMim"
+                                    data-bs-slide="next" aria-label="Próxima imagem do projeto Sobre mim">
+                                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Sobre mim e lista de tarefas</h3>
+                            <p class="card-text">
+                                Criei este site na disciplina de Desenvolvimento Front-End I do IFES
+                                para apresentar minha trajetória e meus interesses. Na página de tarefas,
+                                é possível adicionar e remover itens da lista.
+                            </p>
+                        </div>
+                    </article>
+                </div>
             </div>
+        </section>
+        <section id="marketing" class="container py-5">
+            <h2>Resultados de marketing</h2>
+            <p>
+                Aqui compartilho resultados de campanhas de tráfego pago
+                e comissões que recebi como afiliada.
+            </p>
         </section>
     </main>
 
