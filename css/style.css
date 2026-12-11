@@ -78,3 +78,18 @@ header .navbar-brand {
         margin-inline: auto;
     }
 }
+
+.rodape {
+    border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.rodape a {
+    color: light-dark(#555, #bbb);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.rodape a:hover,
+.rodape a:focus-visible {
+    color: light-dark(#111, #fff);
+}
