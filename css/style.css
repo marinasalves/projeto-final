@@ -34,3 +34,47 @@ header .navbar-brand {
 .botao-projeto:hover {
     background-color: light-dark(#e5e5e5, #383838);
 }
+
+#projetos .card-img-top,
+#marketing .card-img-top {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2.1 / 1;
+    object-fit: contain;
+    background-color: light-dark(#f2f2f2, #151515);
+}
+
+#marketing .card-marketing {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+#marketing .card-marketing .card-img-top {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+#marketing .card-marketing .card-body {
+    padding: 0;
+}
+
+@media (max-width: 575px) {
+    #marketing .card-marketing {
+        grid-template-columns: 1fr;
+    }
+
+    #marketing .card-marketing > a,
+    #marketing .card-marketing > .carousel {
+        width: 75%;
+        max-width: 16rem;
+        margin-inline: auto;
+    }
+}
