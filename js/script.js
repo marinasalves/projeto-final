@@ -37,50 +37,91 @@ if (formulario) {
         campo.setAttribute("aria-invalid", "false");
     }
 
-    // Validação do formulário
+    // Validação do nome
+
+    function validarNome() {
+        if (nome.value.trim() === "") {
+            mostrarErro(nome, "Por favor, informe seu nome.");
+            return false;
+        }
+
+        mostrarValido(nome);
+        return true;
+    }
+
+    // Validação do e-mail
+
+    function validarEmail() {
+        if (email.value.trim() === "") {
+            mostrarErro(email, "Por favor, informe seu e-mail.");
+            return false;
+        }
+
+        if (!email.checkValidity()) {
+            mostrarErro(email, "Digite um e-mail válido.");
+            return false;
+        }
+
+        mostrarValido(email);
+        return true;
+    }
+
+    // Validação do assunto
+
+    function validarAssunto() {
+        if (assunto.value === "") {
+            mostrarErro(assunto, "Selecione um assunto.");
+            return false;
+        }
+
+        mostrarValido(assunto);
+        return true;
+    }
+
+    // Validação da mensagem
+
+    function validarMensagem() {
+        if (mensagem.value.trim() === "") {
+            mostrarErro(mensagem, "Por favor, escreva uma mensagem.");
+            return false;
+        }
+
+        mostrarValido(mensagem);
+        return true;
+    }
+
+    // Validação ao sair dos campos
+
+    nome.addEventListener("blur", validarNome);
+    email.addEventListener("blur", validarEmail);
+    assunto.addEventListener("blur", validarAssunto);
+    mensagem.addEventListener("blur", validarMensagem);
+
+    // Validação em tempo real
+
+    nome.addEventListener("input", validarNome);
+    email.addEventListener("input", validarEmail);
+    assunto.addEventListener("change", validarAssunto);
+    mensagem.addEventListener("input", validarMensagem);
+
+    // Remove a confirmação ao iniciar um novo preenchimento
+
+    formulario.addEventListener("input", function () {
+        retorno.textContent = "";
+    });
+
+    // Envio do formulário
 
     formulario.addEventListener("submit", function (evento) {
 
         evento.preventDefault();
 
-        let valido = true;
+        const nomeValido = validarNome();
+        const emailValido = validarEmail();
+        const assuntoValido = validarAssunto();
+        const mensagemValida = validarMensagem();
 
-        retorno.textContent = "";
-
-        if (nome.value.trim() === "") {
-            mostrarErro(nome, "Por favor, informe seu nome.");
-            valido = false;
-        } else {
-            mostrarValido(nome);
-        }
-
-        if (email.value.trim() === "") {
-            mostrarErro(email, "Por favor, informe seu e-mail.");
-            valido = false;
-        } else if (!email.checkValidity()) {
-            mostrarErro(email, "Digite um e-mail válido.");
-            valido = false;
-        } else {
-            mostrarValido(email);
-        }
-
-        if (assunto.value === "") {
-            mostrarErro(assunto, "Selecione um assunto.");
-            valido = false;
-        } else {
-            mostrarValido(assunto);
-        }
-
-        if (mensagem.value.trim() === "") {
-            mostrarErro(mensagem, "Por favor, escreva uma mensagem.");
-            valido = false;
-        } else {
-            mostrarValido(mensagem);
-        }
-
-        // Mensagem de confirmação do envio simulado
-
-        if (valido) {
+        if (nomeValido && emailValido && assuntoValido && mensagemValida) {
 
             retorno.textContent = "Obrigada, " + nome.value.trim() +
                 "! Sua mensagem foi enviada com sucesso. (Simulação)";
