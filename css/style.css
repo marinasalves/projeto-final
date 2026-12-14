@@ -163,3 +163,26 @@ header .navbar-brand {
 #retorno {
     font-weight: 600;
 }
+
+.pagina-contato .invalido {
+    border: 1px solid #dc3545;
+}
+
+.pagina-contato .valido {
+    border: 1px solid #198754;
+}
+
+.erro {
+    display: block;
+    color: light-dark(#c82333, #ff8585);
+    margin-top: 0.3rem;
+    font-size: 0.875rem;
+}
+
+.erro:empty {
+    margin-top: 0;
+}
+
+.sucesso {
+    color: light-dark(#146c43, #75d69c);
+}

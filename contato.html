@@ -16,19 +16,16 @@
             <div class="container">
                 <a class="navbar-brand" href="index.html">Marina Siqueira</a>
 
-                <button class="btn-outline navbar-toggler" type="button"
-                    data-bs-toggle="drawer" data-bs-target="#menuPrincipal"
-                    aria-controls="menuPrincipal">
+                <button class="btn-outline navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal">
                     Menu
                 </button>
 
-                <dialog class="drawer drawer-end" id="menuPrincipal"
-                    aria-labelledby="tituloMenu">
+                <dialog class="drawer drawer-end" id="menuPrincipal" aria-labelledby="tituloMenu">
 
                     <div class="drawer-header">
                         <span class="drawer-title" id="tituloMenu">Menu</span>
-                        <button class="btn-close" type="button"
-                            data-bs-dismiss="drawer"
+                        <button class="btn-close" type="button" data-bs-dismiss="drawer"
                             aria-label="Fechar menu"></button>
                     </div>
 
@@ -36,8 +33,7 @@
                         <div class="nav navbar-nav ms-auto">
                             <a class="nav-link" href="index.html">Início</a>
                             <a class="nav-link" href="sobre.html">Sobre</a>
-                            <a class="nav-link active" aria-current="page"
-                                href="contato.html">Contato</a>
+                            <a class="nav-link active" aria-current="page" href="contato.html">Contato</a>
                         </div>
                     </div>
 
@@ -64,9 +60,7 @@
                     mais dos meus projetos pelo GitHub.
                 </p>
 
-                <a class="btn botao-projeto"
-                    href="https://github.com/marinasalves"
-                    target="_blank" rel="noopener">
+                <a class="btn botao-projeto" href="https://github.com/marinasalves" target="_blank" rel="noopener">
                     Meu GitHub
                 </a>
             </section>
@@ -82,9 +76,10 @@
                             Nome
                         </label>
 
-                        <input type="text" class="form-control"
-                            id="nome" name="nome"
-                            placeholder="Digite seu nome" required>
+                        <input type="text" class="form-control" id="nome" name="nome" placeholder="Digite seu nome"
+                            aria-describedby="erro-nome" required>
+
+                        <small id="erro-nome" class="erro"></small>
                     </div>
 
                     <div class="mb-3">
@@ -92,9 +87,10 @@
                             E-mail
                         </label>
 
-                        <input type="email" class="form-control"
-                            id="email" name="email"
-                            placeholder="Digite seu e-mail" required>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Digite seu e-mail"
+                            aria-describedby="erro-email" required>
+
+                        <small id="erro-email" class="erro"></small>
                     </div>
 
                     <div class="mb-3">
@@ -102,8 +98,8 @@
                             Assunto
                         </label>
 
-                        <select class="form-control" id="assunto"
-                            name="assunto">
+                        <select class="form-control" id="assunto" name="assunto" aria-describedby="erro-assunto"
+                            required>
 
                             <option value="">Selecione um assunto</option>
                             <option value="marketing">Marketing digital</option>
@@ -113,6 +109,8 @@
                             <option value="outro">Outro assunto</option>
 
                         </select>
+
+                        <small id="erro-assunto" class="erro"></small>
                     </div>
 
                     <div class="mb-3">
@@ -120,11 +118,11 @@
                             Mensagem
                         </label>
 
-                        <textarea class="form-control"
-                            id="mensagem" name="mensagem"
-                            rows="5" maxlength="500"
-                            placeholder="Escreva sua mensagem"
+                        <textarea class="form-control" id="mensagem" name="mensagem" rows="5" maxlength="500"
+                            placeholder="Escreva sua mensagem" aria-describedby="erro-mensagem contador"
                             required></textarea>
+
+                        <small id="erro-mensagem" class="erro"></small>
 
                         <div class="text-end">
                             <small id="contador">0/500 caracteres</small>
