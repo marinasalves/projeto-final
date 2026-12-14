@@ -72,7 +72,7 @@ header .navbar-brand {
     }
 
     #marketing .card-marketing > a,
-    #marketing .card-marketing > .carousel {
+    #marketing .card-marketing > .galeria-comissoes {
         width: 75%;
         max-width: 16rem;
         margin-inline: auto;
