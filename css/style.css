@@ -186,3 +186,9 @@ header .navbar-brand {
 .sucesso {
     color: light-dark(#146c43, #75d69c);
 }
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
