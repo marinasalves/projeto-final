@@ -93,3 +93,31 @@ header .navbar-brand {
 .rodape a:focus-visible {
     color: light-dark(#111, #fff);
 }
+
+.pagina-sobre {
+    padding-block: 4rem;
+}
+
+.pagina-sobre h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.pagina-sobre h2 {
+    margin-bottom: 1rem;
+}
+
+.pagina-sobre p {
+    max-width: 85ch;
+    line-height: 1.7;
+}
+
+.pagina-sobre li {
+    margin-bottom: 0.5rem;
+}
+
+.pagina-sobre ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+}

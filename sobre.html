@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre | Marina Siqueira</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar lg:navbar-expand" aria-label="Menu principal">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Marina Siqueira</a>
+
+                <button class="btn-outline navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal">
+                    Menu
+                </button>
+
+                <dialog class="drawer drawer-end" id="menuPrincipal" aria-labelledby="tituloMenu">
+
+                    <div class="drawer-header">
+                        <span class="drawer-title" id="tituloMenu">Menu</span>
+                        <button class="btn-close" type="button" data-bs-dismiss="drawer"
+                            aria-label="Fechar menu"></button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <div class="nav navbar-nav ms-auto">
+                            <a class="nav-link" href="index.html">Início</a>
+                            <a class="nav-link active" aria-current="page" href="sobre.html">Sobre</a>
+                            <a class="nav-link" href="contato.html">Contato</a>
+                        </div>
+                    </div>
+
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container pagina-sobre">
+
+        <section class="row align-items-center mb-5 g-4">
+
+            <div class="col-12 md:col-8">
+                <h1>Sobre mim</h1>
+
+                <p>
+                    Sou Marina Siqueira, formada em Design pela Universidade
+                    Federal do Espírito Santo (UFES), estrategista digital
+                    e estudante de Análise e Desenvolvimento de Sistemas
+                    pelo Instituto Federal do Espírito Santo (IFES).
+                </p>
+
+                <p>
+                    Minha trajetória profissional reúne três áreas que fazem
+                    parte do meu dia a dia: design, marketing digital e tecnologia.
+                </p>
+            </div>
+
+            <div class="col-12 md:col-4 text-center">
+                <img src="img/marina-siqueira.png" alt="Foto de Marina Siqueira" class="img-fluid foto-perfil">
+            </div>
+
+        </section>
+
+        <section class="mb-5">
+            <h2>Minha trajetória</h2>
+
+            <p>
+                Durante minha formação em Design, desenvolvi conhecimentos
+                sobre comunicação visual, criatividade e experiência do usuário.
+                Com o tempo, comecei a explorar o marketing digital,
+                trabalhando com vendas de produtos digitais como afiliada.
+            </p>
+
+            <p>
+                Ao longo dessa experiência, passei a atuar também com gestão
+                de tráfego pago, criação de anúncios, análise de métricas,
+                estratégias de vendas e atendimento ao cliente.
+            </p>
+
+            <p>
+                O contato com páginas de vendas, ferramentas de automação
+                e plataformas digitais despertou meu interesse pela programação.
+                Foi então que decidi iniciar a graduação em Análise e
+                Desenvolvimento de Sistemas.
+            </p>
+        </section>
+
+        <section class="mb-5">
+            <h2>Conhecimentos e habilidades</h2>
+
+            <div class="row g-3 mt-2">
+
+                <div class="col-12 md:col-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Design</h3>
+                            <ul>
+                                <li>Comunicação visual</li>
+                                <li>Identidade visual</li>
+                                <li>Criação de peças digitais</li>
+                                <li>Experiência do usuário</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 md:col-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Marketing digital</h3>
+                            <ul>
+                                <li>Gestão de tráfego pago</li>
+                                <li>Meta Ads</li>
+                                <li>Análise de métricas</li>
+                                <li>Estratégias de vendas</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 md:col-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Programação</h3>
+                            <ul>
+                                <li>HTML e CSS</li>
+                                <li>JavaScript básico</li>
+                                <li>Bootstrap</li>
+                                <li>Git e GitHub</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Objetivos profissionais</h2>
+
+            <p>
+                Atualmente, busco aprofundar meus conhecimentos em
+                desenvolvimento de sistemas e conquistar minha primeira
+                oportunidade de estágio na área de tecnologia.
+                Quero aproveitar minha experiência com design e marketing
+                para desenvolver projetos que sejam funcionais,
+                intuitivos e visualmente agradáveis.
+            </p>
+
+            <a class="btn botao-projeto" href="contato.html">
+                Fale comigo
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="rodape py-4">
+        <div class="container d-flex flex-column gap-2 sm:flex-row sm:justify-content-between">
+            <span class="fw-bold">Marina Siqueira</span>
+            <a href="contato.html">Fale comigo</a>
+        </div>
+    </footer>
+
+    <script type="module" src="js/bootstrap.bundle.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
