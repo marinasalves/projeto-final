@@ -20,7 +20,7 @@ if (formulario) {
     function mostrarErro(campo, texto) {
         const erro = document.querySelector("#erro-" + campo.id);
         retorno.textContent = "";
-        
+
         erro.textContent = texto;
         campo.classList.add("invalido");
         campo.classList.remove("valido");
@@ -124,8 +124,7 @@ if (formulario) {
 
         if (nomeValido && emailValido && assuntoValido && mensagemValida) {
 
-            retorno.textContent = "Obrigada, " + nome.value.trim() +
-                "! Sua mensagem foi enviada com sucesso. (Simulação)";
+            retorno.textContent = "Obrigada pela mensagem, " + nome.value.trim() + "!";
 
             retorno.classList.add("sucesso");
 
