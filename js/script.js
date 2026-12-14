@@ -19,7 +19,8 @@ if (formulario) {
 
     function mostrarErro(campo, texto) {
         const erro = document.querySelector("#erro-" + campo.id);
-
+        retorno.textContent = "";
+        
         erro.textContent = texto;
         campo.classList.add("invalido");
         campo.classList.remove("valido");
